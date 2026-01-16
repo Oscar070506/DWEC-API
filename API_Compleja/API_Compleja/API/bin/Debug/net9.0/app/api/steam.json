@@ -1,0 +1,473 @@
+{
+  "games": [
+    {
+      "title": "Hollow Knight",
+      "developer": "Team Cherry",
+      "year": 2017,
+      "genre": "Metroidvania",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 9.5, "multiplayer": false },
+      "tags": ["indie", "difficult", "exploration"]
+    },
+    {
+      "title": "Stardew Valley",
+      "developer": "ConcernedApe",
+      "year": 2016,
+      "genre": "Farming RPG",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 9.6, "multiplayer": true },
+      "tags": ["farming", "simulation", "cozy"]
+    },
+    {
+      "title": "Celeste",
+      "developer": "Maddy Makes Games",
+      "year": 2018,
+      "genre": "Platformer",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.4, "multiplayer": false },
+      "tags": ["indie", "precision", "story-rich"]
+    },
+    {
+      "title": "Terraria",
+      "developer": "Re-Logic",
+      "year": 2011,
+      "genre": "Sandbox",
+      "price": { "usd": 9.99 },
+      "stats": { "rating": 9.1, "multiplayer": true },
+      "tags": ["crafting", "building", "exploration"]
+    },
+    {
+      "title": "Dead Cells",
+      "developer": "Motion Twin",
+      "year": 2018,
+      "genre": "Roguelike",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["action", "roguelite", "indie"]
+    },
+    {
+      "title": "The Forest",
+      "developer": "Endnight Games",
+      "year": 2018,
+      "genre": "Survival Horror",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 8.7, "multiplayer": true },
+      "tags": ["survival", "crafting", "open world"]
+    },
+    {
+      "title": "Slay the Spire",
+      "developer": "Mega Crit Games",
+      "year": 2019,
+      "genre": "Deckbuilder",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 9.3, "multiplayer": false },
+      "tags": ["cards", "strategy", "roguelike"]
+    },
+    {
+      "title": "Cuphead",
+      "developer": "Studio MDHR",
+      "year": 2017,
+      "genre": "Run and Gun",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.2, "multiplayer": true },
+      "tags": ["cartoon", "difficult", "boss rush"]
+    },
+    {
+      "title": "RimWorld",
+      "developer": "Ludeon Studios",
+      "year": 2018,
+      "genre": "Simulation",
+      "price": { "usd": 34.99 },
+      "stats": { "rating": 9.7, "multiplayer": false },
+      "tags": ["colony sim", "story generator", "strategy"]
+    },
+    {
+      "title": "Subnautica",
+      "developer": "Unknown Worlds",
+      "year": 2018,
+      "genre": "Survival",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["ocean", "exploration", "crafting"]
+    },
+    {
+      "title": "Don't Starve Together",
+      "developer": "Klei Entertainment",
+      "year": 2016,
+      "genre": "Survival",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 8.9, "multiplayer": true },
+      "tags": ["survival", "crafting", "multiplayer"]
+    },
+    {
+      "title": "Factorio",
+      "developer": "Wube Software",
+      "year": 2020,
+      "genre": "Automation",
+      "price": { "usd": 35.00 },
+      "stats": { "rating": 9.8, "multiplayer": true },
+      "tags": ["factory", "automation", "strategy"]
+    },
+    {
+      "title": "Risk of Rain 2",
+      "developer": "Hopoo Games",
+      "year": 2020,
+      "genre": "Roguelike Shooter",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 9.1, "multiplayer": true },
+      "tags": ["roguelike", "action", "co-op"]
+    },
+    {
+      "title": "Oxygen Not Included",
+      "developer": "Klei Entertainment",
+      "year": 2019,
+      "genre": "Colony Management",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["simulation", "survival", "strategy"]
+    },
+    {
+      "title": "Left 4 Dead 2",
+      "developer": "Valve",
+      "year": 2009,
+      "genre": "Co-op Shooter",
+      "price": { "usd": 9.99 },
+      "stats": { "rating": 9.2, "multiplayer": true },
+      "tags": ["zombies", "co-op", "action"]
+    },
+    {
+      "title": "PAYDAY 2",
+      "developer": "Overkill Software",
+      "year": 2013,
+      "genre": "FPS",
+      "price": { "usd": 9.99 },
+      "stats": { "rating": 8.5, "multiplayer": true },
+      "tags": ["heist", "co-op", "action"]
+    },
+    {
+      "title": "Euro Truck Simulator 2",
+      "developer": "SCS Software",
+      "year": 2012,
+      "genre": "Simulation",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["driving", "relaxing", "simulation"]
+    },
+    {
+      "title": "Deep Rock Galactic",
+      "developer": "Ghost Ship Games",
+      "year": 2020,
+      "genre": "Co-op Shooter",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 9.5, "multiplayer": true },
+      "tags": ["co-op", "mining", "aliens"]
+    },
+    {
+      "title": "Enter the Gungeon",
+      "developer": "Dodge Roll",
+      "year": 2016,
+      "genre": "Roguelike",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 8.8, "multiplayer": true },
+      "tags": ["bullet hell", "roguelike", "indie"]
+    },
+    {
+      "title": "The Binding of Isaac: Rebirth",
+      "developer": "Nicalis",
+      "year": 2014,
+      "genre": "Roguelike",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 9.4, "multiplayer": false },
+      "tags": ["roguelike", "dark", "indie"]
+    },
+    {
+      "title": "Phasmophobia",
+      "developer": "Kinetic Games",
+      "year": 2020,
+      "genre": "Horror Co-op",
+      "price": { "usd": 13.99 },
+      "stats": { "rating": 9.0, "multiplayer": true },
+      "tags": ["ghosts", "horror", "co-op"]
+    },
+    {
+      "title": "Cities: Skylines",
+      "developer": "Colossal Order",
+      "year": 2015,
+      "genre": "City Builder",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 9.1, "multiplayer": false },
+      "tags": ["city building", "simulation", "strategy"]
+    },
+    {
+      "title": "Brawlhalla",
+      "developer": "Blue Mammoth Games",
+      "year": 2017,
+      "genre": "Fighting",
+      "price": { "usd": 0.00 },
+      "stats": { "rating": 8.2, "multiplayer": true },
+      "tags": ["fighting", "platform", "free to play"]
+    },
+    {
+      "title": "Warframe",
+      "developer": "Digital Extremes",
+      "year": 2013,
+      "genre": "Action RPG",
+      "price": { "usd": 0.00 },
+      "stats": { "rating": 8.7, "multiplayer": true },
+      "tags": ["sci-fi", "looter shooter", "free to play"]
+    },
+    {
+      "title": "Portal 2",
+      "developer": "Valve",
+      "year": 2011,
+      "genre": "Puzzle",
+      "price": { "usd": 9.99 },
+      "stats": { "rating": 9.6, "multiplayer": true },
+      "tags": ["puzzles", "story-rich", "co-op"]
+    },
+    {
+      "title": "Hades",
+      "developer": "Supergiant Games",
+      "year": 2020,
+      "genre": "Action Roguelike",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 9.7, "multiplayer": false },
+      "tags": ["roguelike", "mythology", "indie"]
+    },
+    {
+      "title": "Grim Dawn",
+      "developer": "Crate Entertainment",
+      "year": 2016,
+      "genre": "ARPG",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 8.9, "multiplayer": true },
+      "tags": ["hack and slash", "dark fantasy", "loot"]
+    },
+    {
+      "title": "Project Zomboid",
+      "developer": "The Indie Stone",
+      "year": 2021,
+      "genre": "Survival",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.3, "multiplayer": true },
+      "tags": ["zombies", "survival", "isometric"]
+    },
+    {
+      "title": "Satisfactory",
+      "developer": "Coffee Stain Studios",
+      "year": 2020,
+      "genre": "Factory Builder",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 9.2, "multiplayer": true },
+      "tags": ["automation", "building", "exploration"]
+    },
+    {
+      "title": "Hotline Miami",
+      "developer": "Dennaton Games",
+      "year": 2012,
+      "genre": "Top-down Shooter",
+      "price": { "usd": 9.99 },
+      "stats": { "rating": 8.8, "multiplayer": false },
+      "tags": ["retro", "violent", "fast-paced"]
+    },
+
+    {
+      "title": "Moonlighter",
+      "developer": "Digital Sun",
+      "year": 2018,
+      "genre": "Action RPG",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 8.5, "multiplayer": false },
+      "tags": ["shop management", "indie", "dungeons"]
+    },
+    {
+      "title": "The Witcher 3",
+      "developer": "CD Projekt RED",
+      "year": 2015,
+      "genre": "RPG",
+      "price": { "usd": 39.99 },
+      "stats": { "rating": 9.8, "multiplayer": false },
+      "tags": ["open world", "fantasy", "story-rich"]
+    },
+    {
+      "title": "Dark Souls 3",
+      "developer": "FromSoftware",
+      "year": 2016,
+      "genre": "Action RPG",
+      "price": { "usd": 59.99 },
+      "stats": { "rating": 9.1, "multiplayer": true },
+      "tags": ["difficult", "dark fantasy", "soulslike"]
+    },
+    {
+      "title": "No Man's Sky",
+      "developer": "Hello Games",
+      "year": 2016,
+      "genre": "Space Exploration",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 8.6, "multiplayer": true },
+      "tags": ["space", "exploration", "survival"]
+    },
+    {
+      "title": "Slime Rancher",
+      "developer": "Monomi Park",
+      "year": 2017,
+      "genre": "Adventure",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["cute", "farming", "exploration"]
+    },
+    {
+      "title": "Castle Crashers",
+      "developer": "The Behemoth",
+      "year": 2012,
+      "genre": "Beat'em Up",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 8.9, "multiplayer": true },
+      "tags": ["co-op", "funny", "action"]
+    },
+    {
+      "title": "For The King",
+      "developer": "IronOak Games",
+      "year": 2018,
+      "genre": "Strategy RPG",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 8.8, "multiplayer": true },
+      "tags": ["turn-based", "rpg", "co-op"]
+    },
+    {
+      "title": "Insurgency: Sandstorm",
+      "developer": "New World Interactive",
+      "year": 2018,
+      "genre": "Tactical Shooter",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 8.7, "multiplayer": true },
+      "tags": ["military", "fps", "realistic"]
+    },
+    {
+      "title": "Fall Guys",
+      "developer": "Mediatonic",
+      "year": 2020,
+      "genre": "Party Game",
+      "price": { "usd": 0.00 },
+      "stats": { "rating": 8.0, "multiplayer": true },
+      "tags": ["party", "platform", "funny"]
+    },
+    {
+      "title": "Raft",
+      "developer": "Redbeet Interactive",
+      "year": 2022,
+      "genre": "Survival",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.0, "multiplayer": true },
+      "tags": ["crafting", "ocean", "co-op"]
+    },
+    {
+      "title": "V Rising",
+      "developer": "Stunlock Studios",
+      "year": 2022,
+      "genre": "Survival RPG",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 8.8, "multiplayer": true },
+      "tags": ["vampire", "base building", "action"]
+    },
+    {
+      "title": "Planet Zoo",
+      "developer": "Frontier",
+      "year": 2019,
+      "genre": "Simulation",
+      "price": { "usd": 44.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["animals", "management", "building"]
+    },
+    {
+      "title": "Grounded",
+      "developer": "Obsidian",
+      "year": 2022,
+      "genre": "Survival",
+      "price": { "usd": 39.99 },
+      "stats": { "rating": 8.9, "multiplayer": true },
+      "tags": ["survival", "co-op", "insects"]
+    },
+    {
+      "title": "Teardown",
+      "developer": "Tuxedo Labs",
+      "year": 2022,
+      "genre": "Voxel Destruction",
+      "price": { "usd": 29.99 },
+      "stats": { "rating": 9.2, "multiplayer": false },
+      "tags": ["physics", "destruction", "sandbox"]
+    },
+    {
+      "title": "Planet Coaster",
+      "developer": "Frontier",
+      "year": 2016,
+      "genre": "Simulation",
+      "price": { "usd": 44.99 },
+      "stats": { "rating": 8.9, "multiplayer": false },
+      "tags": ["coaster", "building", "management"]
+    },
+    {
+      "title": "Don't Starve",
+      "developer": "Klei Entertainment",
+      "year": 2013,
+      "genre": "Survival",
+      "price": { "usd": 14.99 },
+      "stats": { "rating": 8.7, "multiplayer": false },
+      "tags": ["survival", "crafting", "indie"]
+    },
+    {
+      "title": "Little Nightmares",
+      "developer": "Tarsier Studios",
+      "year": 2017,
+      "genre": "Horror Platformer",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.0, "multiplayer": false },
+      "tags": ["horror", "story-rich", "atmospheric"]
+    },
+    {
+      "title": "Ultrakill",
+      "developer": "Arsi “Hakita” Patala",
+      "year": 2020,
+      "genre": "Retro FPS",
+      "price": { "usd": 24.99 },
+      "stats": { "rating": 9.9, "multiplayer": false },
+      "tags": ["retro", "fast-paced", "violence"]
+    },
+    {
+      "title": "Escape the Backrooms",
+      "developer": "Fancy Games",
+      "year": 2022,
+      "genre": "Horror",
+      "price": { "usd": 9.99 },
+      "stats": { "rating": 8.5, "multiplayer": true },
+      "tags": ["backrooms", "horror", "co-op"]
+    },
+    {
+      "title": "PlateUp!",
+      "developer": "It's happening",
+      "year": 2022,
+      "genre": "Restaurant Management",
+      "price": { "usd": 19.99 },
+      "stats": { "rating": 9.1, "multiplayer": true },
+      "tags": ["cooking", "co-op", "management"]
+    },
+    {
+      "title": "AristoPutas2",
+      "developer": "Baity Bait",
+      "year": 2001,
+      "genre": "Horror",
+      "price": { "usd": 999.99 },
+      "stats": { "rating": 6.7, "multiplayer": false },
+      "tags": ["cooking", "co-op", "management"]
+    },
+    {
+      "title": "AlfonsoNiggerRape",
+      "developer": "Emilio Soto Ginger",
+      "year": 2077,
+      "genre": "Python en Sistemas",
+      "price": { "usd": 50.99 },
+      "stats": { "rating": 10.00, "multiplayer": true },
+      "tags": ["cooking", "co-op", "erotic"]
+    }
+  ]
+}

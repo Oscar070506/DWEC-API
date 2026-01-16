@@ -1,0 +1,15 @@
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\bin\Debug\net9.0\app\api\steam.json
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\bin\Debug\net9.0\API.exe
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\bin\Debug\net9.0\API.deps.json
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\bin\Debug\net9.0\API.runtimeconfig.json
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\bin\Debug\net9.0\API.dll
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\bin\Debug\net9.0\API.pdb
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.dll
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\refint\API.dll
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.pdb
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\API.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\DWEC - API2.2\API\obj\Debug\net9.0\ref\API.dll

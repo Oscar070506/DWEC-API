@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "start-api": "node ./API/app/api/api.js",
+    "start-main": "dotnet run --project ./API/API_COMPLEJA.csproj",
+    "start-all": "start npm run start-api && dotnet run --project ./API_Compleja/API/API_Compleja.csproj"
+  }
+}
